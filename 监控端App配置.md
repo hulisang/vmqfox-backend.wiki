@@ -1,6 +1,6 @@
 # 监控端 App（vmqApk）配置
 
-> 免签收款的核心：一台**专用安卓手机**登录微信/支付宝，安装监控端 App，监听到账通知栏并推送到 vmqfox 服务端完成核销。App 源码见 <https://github.com/szvone/vmqApk>。
+> 免签收款的核心：一台**专用安卓手机**登录微信/支付宝，安装监控端 App，监听到账通知栏并推送到 vmqfox 服务端完成核销。App 下载与源码见 <https://github.com/hulisang/vmqApk/releases>（基于 szvone/vmqApk 的发布版）。
 
 ## 一、安装 App
 

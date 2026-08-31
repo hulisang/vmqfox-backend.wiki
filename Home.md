@@ -35,7 +35,7 @@
 ## 相关仓库
 
 - 后端（本仓库）：<https://github.com/hulisang/vmqfox-backend>
-- 安卓监控端：<https://github.com/szvone/vmqApk>（ releases 下载 APK，安装到专用手机）
+- 安卓监控端：<https://github.com/hulisang/vmqApk/releases>（下载 APK，安装到专用手机）
 
 ## 版本提示
 
